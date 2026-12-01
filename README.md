@@ -1,4 +1,4 @@
-## Hi there 👋I am SASUKE.I really wish someone would come and hang out with me!Coding together!!
+## Hi there 👋I am SASUKE.A strange king.
 ![Typing SVG](https://readme-typing-svg.demolab.com/?lines=你好呀！;我是SASUKE;=￣ω￣=)
 
 - 🔭 I'm currently working on **Python，Java，JavaScript，HTML**
